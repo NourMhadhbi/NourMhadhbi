@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Nour Mhadhbi — Ingénierie des données et IA"/>
+<img src="banner.svg" width="100%" alt="Nour Mhadhbi — Ingénierie des données et IA"/>
 
 <br/>
 
