@@ -16,7 +16,7 @@
 
 <a name="francais"></a>
 
-<img src="assets/s01.svg" width="100%" alt="01 — À propos"/>
+<img src="s01.svg" width="100%" alt="01 — À propos"/>
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ Je transforme des données brutes en solutions **fiables, mesurables et prêtes 
 
 <br/>
 
-<img src="assets/s02.svg" width="100%" alt="02 — Projets"/>
+<img src="s02.svg" width="100%" alt="02 — Projets"/>
 
 ### Projets phares
 
@@ -140,7 +140,7 @@ Acheminement des alertes de détection de vol vers une application mobile : API 
 
 <br/>
 
-<img src="assets/s03.svg" width="100%" alt="03 — Expérience"/>
+<img src="s03.svg" width="100%" alt="03 — Expérience"/>
 
 | Période | Poste | Entreprise | Réalisations |
 |:--|:--|:--|:--|
@@ -151,7 +151,7 @@ Acheminement des alertes de détection de vol vers une application mobile : API 
 
 <br/>
 
-<img src="assets/s04.svg" width="100%" alt="04 — Compétences"/>
+<img src="s04.svg" width="100%" alt="04 — Compétences"/>
 
 | | |
 |:--|:--|
